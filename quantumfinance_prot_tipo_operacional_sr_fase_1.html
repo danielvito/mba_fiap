@@ -138,7 +138,7 @@
                   </span>
                 </div>
                 <p class="text-xs text-slate-600 mt-1">
-                  <strong>Ana P.</strong> (<code class="text-[11px] bg-slate-100 px-1 rounded">Cliente_000014</code>) • Apenas Conta Corrente e Cartão de Crédito (sem investimentos e sem Crédito Pessoal).
+                  <strong>Ana P.</strong> (<code class="text-[11px] bg-slate-100 px-1 rounded">Cliente_000012</code>) • Apenas Conta Corrente e Cartão de Crédito (sem investimentos e sem Crédito Pessoal).
                 </p>
               </div>
             </button>
@@ -162,7 +162,7 @@
                   </span>
                 </div>
                 <p class="text-xs text-slate-600 mt-1">
-                  <strong>Marcos S.</strong> (<code class="text-[11px] bg-slate-100 px-1 rounded">Cliente_000089</code>) • Conta Corrente, Cartão de Crédito e <strong>Poupança (R$ 14.500,00)</strong>.
+                  <strong>Marcos S.</strong> (<code class="text-[11px] bg-slate-100 px-1 rounded">Cliente_000089</code>) • Conta Corrente, Cartão de Crédito e <strong>Poupança (R$ 10.901,84)</strong>.
                 </p>
               </div>
             </button>
@@ -170,8 +170,8 @@
 
           <div id="scenario3-toggle-wrapper" class="hidden mt-4 pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50 rounded-xl p-3.5">
             <div>
-              <p class="text-xs font-semibold text-[#0B2545]">Simular perfil de similaridade (Open Finance)</p>
-              <p class="text-[11px] text-slate-500">Alterne o vizinho mais próximo na base (inverso da distância euclidiana).</p>
+              <p class="text-xs font-semibold text-[#0B2545]">Resultado do modelo: Renda Fixa (sim 0,97 • confiança 0,63)</p>
+              <p class="text-[11px] text-slate-500">Voto dos 5 vizinhos mais próximos, ponderado por 1/(1+d). Alterne para ver como o app exibiria Renda Variável.</p>
             </div>
             <div class="inline-flex rounded-lg bg-slate-200 p-1 shrink-0">
               <button
@@ -220,7 +220,7 @@
                 </div>
               </div>
               <span class="text-[11px] font-mono font-semibold text-[#00838F] bg-white px-2.5 py-1 rounded-md border border-cyan-200 self-start sm:self-center" id="of-likes-pill">
-                likes: 47
+                likes: 18
               </span>
             </div>
 
@@ -280,7 +280,7 @@
                   <span class="text-[11px] text-slate-200" id="phone-balance-label">Posição em Poupança</span>
                   <span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-white/15 text-cyan-100" id="phone-client-id">Cliente_000089</span>
                 </div>
-                <p id="phone-balance-value" class="text-xl font-extrabold tracking-tight mt-1">R$ 14.500,00</p>
+                <p id="phone-balance-value" class="text-xl font-extrabold tracking-tight mt-1">R$ 10.901,84</p>
               </div>
             </div>
 
@@ -393,18 +393,18 @@
           status_open_finance: 'ATIVO'
         },
         products: [
-          { name: 'Conta Corrente', detail: 'Ativa • Movimento diário', badge: 'Ativo', value: 'R$ 1.840,00' },
-          { name: 'Cartão de Crédito', detail: 'Fatura atual em aberto', badge: 'Ativo', value: 'R$ 2.410,50' },
+          { name: 'Conta Corrente', detail: 'Ativa • Movimento diário', badge: 'Ativo', value: 'R$ 5.968,69' },
+          { name: 'Cartão de Crédito', detail: 'Fatura atual em aberto', badge: 'Ativo', value: 'R$ 6.563,36' },
           { name: 'Crédito Pessoal', detail: 'Saldo devedor / contrato', badge: 'Em curso', value: 'R$ 21.182,23', highlight: 'amber' }
         ]
       },
       2: {
-        id: 'Cliente_000014',
+        id: 'Cliente_000012',
         greeting: 'Olá, Ana',
         avatar: 'AP',
         avatarBg: 'bg-sky-600',
         balanceLabel: 'Saldo em Conta Corrente',
-        balanceValue: 'R$ 3.420,80',
+        balanceValue: 'R$ 4.698,74',
         openFinanceStatus: 'Ativo • Quantidade_Likes_Simulada recebida (sem histórico de invest.)',
         likesPill: 'likes: 12 (Cold Start)',
         checks: [
@@ -413,15 +413,15 @@
           { title: '[3] Motor SR (Euclid.)', result: 'Não acionado', status: 'neutral' }
         ],
         payload: {
-          id_cliente: 'Cliente_000014',
+          id_cliente: 'Cliente_000012',
           produto_recomendado: 'Poupanca',
-          score_similaridade: 1.0,
+          score_similaridade: null,
           regra_origem: 'COLD_START_POUPANCA',
           status_open_finance: 'ATIVO'
         },
         products: [
-          { name: 'Conta Corrente', detail: 'Saldo disponível', badge: 'Ativo', value: 'R$ 3.420,80' },
-          { name: 'Cartão de Crédito', detail: 'Limite disponível', badge: 'Ativo', value: 'R$ 4.500,00' }
+          { name: 'Conta Corrente', detail: 'Saldo disponível', badge: 'Ativo', value: 'R$ 4.698,74' },
+          { name: 'Cartão de Crédito', detail: 'Limite disponível', badge: 'Ativo', value: 'R$ 3.925,91' }
         ]
       },
       3: {
@@ -430,12 +430,12 @@
         avatar: 'MS',
         avatarBg: 'bg-[#00838F]',
         balanceLabel: 'Posição em Poupança',
-        balanceValue: 'R$ 14.500,00',
+        balanceValue: 'R$ 10.901,84',
         openFinanceStatus: 'Ativo • Quantidade_Likes_Simulada recebida via API Open Finance',
         products: [
-          { name: 'Conta Corrente', detail: 'Saldo disponível', badge: 'Ativo', value: 'R$ 2.190,40' },
-          { name: 'Cartão de Crédito', detail: 'Limite disponível', badge: 'Ativo', value: 'R$ 8.200,00' },
-          { name: 'Poupança', detail: 'Reserva atual', badge: 'Ativo', value: 'R$ 14.500,00', highlight: 'teal' }
+          { name: 'Conta Corrente', detail: 'Saldo disponível', badge: 'Ativo', value: 'R$ 5.572,40' },
+          { name: 'Cartão de Crédito', detail: 'Limite disponível', badge: 'Ativo', value: 'R$ 3.894,16' },
+          { name: 'Poupança', detail: 'Reserva atual', badge: 'Ativo', value: 'R$ 10.901,84', highlight: 'teal' }
         ]
       }
     };
@@ -509,22 +509,23 @@
 
       if (currentScenario === 3) {
         const isRF = srTarget === 'RF';
-        likesPill = isRF ? 'likes: 47 (Open Finance)' : 'likes: 61 (Open Finance)';
+        likesPill = 'likes Poupança: 18';
         checks = [
           { title: '[1] Crédito Pessoal?', result: 'NÃO — Liberado', status: 'ok' },
           { title: '[2] Já investe?', result: 'SIM — Poupança', status: 'ok' },
           {
             title: '[3] Motor SR (Euclid.)',
-            result: isRF ? '1/(1+d) = 0,89 → RF' : '1/(1+d) = 0,92 → RV',
+            result: isRF ? 'k=5 • sim 0,97 → RF' : 'Simulação de tela (RV)',
             status: 'sr'
           }
         ];
         payload = {
           id_cliente: 'Cliente_000089',
           produto_recomendado: isRF ? 'Renda Fixa' : 'Renda Variavel',
-          score_similaridade: isRF ? 0.89 : 0.92,
+          score_similaridade: isRF ? 0.9673 : null,
+          confianca_voto: isRF ? 0.6256 : null,
           regra_origem: 'SR_DISTANCIA_EUCLIDIANA_OPEN_FINANCE',
-          likes_open_finance: isRF ? 47 : 61
+          likes_poupanca: 18
         };
       }
 
@@ -614,7 +615,7 @@
       } else {
         const isRF = srTarget === 'RF';
         const prodName = isRF ? 'Renda Fixa' : 'Renda Variável';
-        const score = isRF ? '0,89' : '0,92';
+        const score = isRF ? '0,97' : 'n/d';
         const desc = isRF
           ? 'Com base no seu perfil e nos seus dados de engajamento via Open Finance, clientes parecidos com você estão diversificando além da Poupança com <strong>Renda Fixa</strong>.'
           : 'Com base no seu perfil e alto engajamento detectado via Open Finance, clientes similares estão buscando maior potencial de retorno com <strong>Renda Variável</strong>.';
@@ -634,7 +635,7 @@
             <div class="mt-3 grid grid-cols-2 gap-2">
               <button
                 type="button"
-                onclick="openModal('Simulação de ${prodName}', 'Simulamos uma aplicação de R$ 14.500,00 em ${prodName} considerando seu perfil e o score de similaridade (${score}).', 'Origem da oferta: SR_DISTANCIA_EUCLIDIANA_OPEN_FINANCE.')"
+                onclick="openModal('Simulação de ${prodName}', 'Simulamos uma aplicação de R$ 10.901,84 em ${prodName} considerando seu perfil e o score de similaridade (${score}).', 'Origem da oferta: SR_DISTANCIA_EUCLIDIANA_OPEN_FINANCE.')"
                 class="py-2 px-3 rounded-xl bg-white text-[#0B2545] hover:bg-slate-100 text-xs font-bold transition-colors"
               >
                 Simular Rendimento
