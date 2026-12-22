@@ -17,7 +17,7 @@ O SR recomenda produtos de investimento aos clientes da fintech QuantumFinance a
 | Arquivo | Conteúdo |
 |---|---|
 | `Trabalho Final - Sistemas de Recomendação_vfinal.pdf` | Apresentação (documento-guia da entrega) |
-| `Trabalho Final - Sistemas de Recomendação2.pptx` | Fonte editável da apresentação |
+| `Trabalho Final - Sistemas de Recomendação2.pptx` | Rascunho inicial da apresentação |
 | `arquiteturaSR_QuantumFinance.drawio.pdf` | Desenho da arquitetura |
 | `quantumfinance_prot_tipo_operacional_sr_fase_1.html` | Protótipo operacional (abrir no navegador). Versão online: https://danielvito.github.io/mba_fiap/ |
 | `QuantumFinance_SystemRecommendation.ipynb` | Código da PoC: análise exploratória, motor de recomendação, simulação de impacto e avaliação offline |
