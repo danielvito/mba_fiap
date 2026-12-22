@@ -19,10 +19,10 @@ O SR recomenda produtos de investimento aos clientes da fintech QuantumFinance a
 | `Trabalho Final - Sistemas de Recomendação_vfinal.pdf` | Apresentação (documento-guia da entrega) |
 | `Trabalho Final - Sistemas de Recomendação2.pptx` | Fonte editável da apresentação |
 | `arquiteturaSR_QuantumFinance.drawio.pdf` | Desenho da arquitetura |
-| `quantumfinance_prot_tipo_operacional_sr_fase_1.html` | Protótipo operacional (abrir no navegador). Versão online: https://tan-karia-70.tiiny.site |
+| `quantumfinance_prot_tipo_operacional_sr_fase_1.html` | Protótipo operacional (abrir no navegador). Versão online: https://danielvito.github.io/mba_fiap/ |
 | `QuantumFinance_SystemRecommendation.ipynb` | Código da PoC: análise exploratória, motor de recomendação, simulação de impacto e avaliação offline |
 | `base_consolidada_150k_clientes_com_likes_simulados.csv` | Base simulada (150 mil clientes) |
 
 ## Como executar
 
-Abra o notebook no Google Colab ou no Jupyter e execute todas as células. A base é carregada diretamente deste repositório (branch `trabalho_final_sr`). Dependências: `pandas`, `numpy`, `scipy`, `matplotlib` e `seaborn`.
+Abra o notebook no Google Colab ou no Jupyter e execute todas as células. A base é carregada diretamente deste repositório (`danielvito/mba_fiap`, branch `trabalho_final_sr`). Dependências: `pandas`, `numpy`, `scipy`, `matplotlib` e `seaborn`.
